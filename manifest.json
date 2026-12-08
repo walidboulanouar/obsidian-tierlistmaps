@@ -1,0 +1,10 @@
+{
+  "id": "tierlistmaps",
+  "name": "Tierlistmaps",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "Embed tier lists, 2x2 maps and charts from tierlistmaps.com in a code block, and turn a list in a note into a tier list.",
+  "author": "Walid Boulanouar",
+  "authorUrl": "https://tierlistmaps.com",
+  "isDesktopOnly": false
+}
